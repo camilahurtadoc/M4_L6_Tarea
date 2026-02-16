@@ -21,6 +21,16 @@
             android:contentDescription="perro"
             android:scaleType="centerCrop"
             app:srcCompat="@drawable/lupita" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="40sp"
+            android:background="#6E8BC34A"
+            android:fontFamily="sans-serif-medium"
+            android:text="Lupita"
+            android:textAlignment="center"
+            android:textSize="24sp" />
     </RelativeLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
 
